@@ -16,6 +16,7 @@ It is built in 8 milestones (M0 to M7), one per program phase, and every milesto
 ```
 brewhub/
   README.md        this file
+  MENTOR_INSTRUCTIONS.md  the Claude Project instructions for the mentor (paste into the Project)
   PROGRESS.md      single source of truth for where the program stands
   notes/           gotcha cards, one file per phase (gotcha-phase-0.md, ...)
   docs/            specs, RFCs and ADRs (from M1 onward)
