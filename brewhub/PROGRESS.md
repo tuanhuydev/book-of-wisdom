@@ -6,7 +6,7 @@ Single source of truth for the Kotlin and Spring Boot senior backend program. Up
 
 - **Phase:** 0 — Logical thinking and problem decomposition
 - **Module:** 0.1 — Reading code like a machine (Learning)
-- **Next action:** Re-test call-stack snapshot on a fresh moment with no example, then Gate 1 explain-back for 0.1
+- **Next action:** Gate 1 explain-back for 0.1
 - **Open BrewHub PRs:** none
 - **Started:** 2026-12-12
 
@@ -16,7 +16,7 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 
 | Module | Topic | Status | Last touched | Notes |
 | --- | --- | --- | --- | --- |
-| 0.1 | Reading code like a machine | Learning | 2026-12-13 | Trace tables and loops passed. Call stack passed only after a worked example. Gate 1 not yet taken. |
+| 0.1 | Reading code like a machine | Learning | 2026-12-13 | Trace tables and loops passed. Call stack re-tested on a fresh moment and passed. Gate 1 not yet taken. |
 | 0.2 | Boolean logic and conditions | Not started | | |
 | 0.3 | Decomposition and pseudocode | Not started | | |
 | 0.4 | Edge cases and test thinking | Not started | | |
@@ -105,8 +105,8 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 
 Recurring slips and weak spots, with the module they belong to. Blocking misunderstandings are marked **(blocking)** until re-tested.
 
-- **(blocking)** 0.1: call stack is a snapshot of calls started and not yet returned, not a history of all calls. Same mistake 3 times; passed only after a worked example. Re-test on a fresh moment with no example.
-- **(blocking, cleared once re-tested)** 0.1: a function sees only its own frame's variables; a parameter is a copy in a new frame. Said "withOatMilk reads drinkPrice's frame", then answered correctly after correction.
+- 0.1: call stack snapshot (cleared 2026-12-13, passed a fresh 3-frame moment with no example). Residual slips: leaves out a frame's parameters; writes a line's future result as if it already ran (stopped AT a line means it has not run yet).
+- 0.1: a function sees only its own frame; a parameter is a copy in a new frame (cleared 2026-12-13, explained correctly after correction).
 - 0.1: reads code approximately instead of character by character (string template output, spaces, parameter names). Seen twice; fixed on the second try.
 - 0.1: says "reference" for a returned value; "callstack" for a frame.
 
