@@ -2,4 +2,10 @@
 
 One card per sub-topic, 3 to 6 lines, appended as modules clear. Plain words first, the precise term in parentheses.
 
-_(No cards yet.)_
+## 0.1 Reading code like a machine
+
+- The call stack is a photo of one moment, not a diary: it holds only calls that have started and not yet returned (active frames). A function that already returned is gone; one that has not been called yet is not there.
+- Call = a new box goes on top (push a frame). Return = the top box comes off and its value goes into the box below (pop).
+- Same name, different boxes: each call has its own copy of its variables (local scope per frame). A parameter is a copy of the value, so changing it never changes the caller's variable (pass by value).
+- A loop condition is checked one more time than the body runs. `continue` skips the rest of this pass; `break` leaves the loop.
+- Predict output character by character, including spaces and brackets; do not round it to "about right".
