@@ -9,3 +9,5 @@ One card per sub-topic, 3 to 6 lines, appended as modules clear. Plain words fir
 - Same name, different boxes: each call has its own copy of its variables (local scope per frame). A parameter is a copy of the value, so changing it never changes the caller's variable (pass by value).
 - A loop condition is checked one more time than the body runs. `continue` skips the rest of this pass; `break` leaves the loop.
 - Predict output character by character, including spaces and brackets; do not round it to "about right".
+- Recursion without a stopping case never returns, so no frame is ever removed and the stack fills up (stack overflow). A `while (true)` loop runs forever too, but with one frame, so it does not.
+- Why the stack is last-in, first-out: the caller waits for the callee's result, so the newest call must finish first (LIFO because of dependency, not just by definition).
