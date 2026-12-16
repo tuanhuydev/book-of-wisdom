@@ -5,8 +5,8 @@ Single source of truth for the Kotlin and Spring Boot senior backend program. Up
 ## Current position
 
 - **Phase:** 0 — Logical thinking and problem decomposition
-- **Module:** 0.1 — Reading code like a machine (G1)
-- **Next action:** Gate 2 katas for 0.1: one fresh nested-call trace, one loop trace with continue/break, one debug kata in IntelliJ
+- **Module:** 0.1 — Reading code like a machine (G2); next is 0.2
+- **Next action:** Start module 0.2 (Boolean logic and conditions). Open with a short recall of the 0.1 gotcha card.
 - **Open BrewHub PRs:** none
 - **Started:** 2026-12-12
 
@@ -16,7 +16,7 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 
 | Module | Topic | Status | Last touched | Notes |
 | --- | --- | --- | --- | --- |
-| 0.1 | Reading code like a machine | G1 | 2026-12-14 | Gate 1 passed 2026-12-14 (Q2 on recursion failed first, passed on re-test). Gate 2 katas pending. |
+| 0.1 | Reading code like a machine | G2 | 2026-12-16 | Gate 1 passed 2026-12-14. Gate 2 passed 2026-12-16: nested-call stack (1 blank fixed), loop with continue/break, debug off-by-one. Gate 3 waits for the first BrewHub PR (Phase 0 has no milestone). |
 | 0.2 | Boolean logic and conditions | Not started | | |
 | 0.3 | Decomposition and pseudocode | Not started | | |
 | 0.4 | Edge cases and test thinking | Not started | | |
@@ -105,7 +105,7 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 
 Recurring slips and weak spots, with the module they belong to. Blocking misunderstandings are marked **(blocking)** until re-tested.
 
-- 0.1: call stack snapshot (cleared 2026-12-13, passed a fresh 3-frame moment with no example). Residual slips: leaves out a frame's parameters; writes a line's future result as if it already ran (stopped AT a line means it has not run yet).
+- 0.1: call stack snapshot (cleared 2026-12-13, passed a fresh 3-frame moment with no example). Residual slips: leaves out a frame's parameters; writes a line's future result as if it already ran (stopped AT a line means it has not run yet). Seen 3 times, still appeared in Gate 2 kata 1.
 - 0.1: a function sees only its own frame; a parameter is a copy in a new frame (cleared 2026-12-13, explained correctly after correction).
 - 0.1: reads code approximately instead of character by character (string template output, spaces, parameter names). Seen twice; fixed on the second try.
 - 0.1: says "call" when a frame is created and "return" for the same thing; in recursion nothing returns, so each call keeps its frame.
@@ -115,6 +115,7 @@ Recurring slips and weak spots, with the module they belong to. Blocking misunde
 
 Newest first. One line per session: date, what was covered, result.
 
+- 2026-12-16 — 0.1 Gate 2 passed (3 katas: nested-call stack, loop with continue/break, debug off-by-one). 0.1 is now G2.
 - 2026-12-14 — 0.1 Gate 1 explain-back: passed after one re-test (recursion fills the stack; first answer said it runs forever). Feedback from Huy noted: grade mechanism, not language trivia.
 - 2026-12-13 — 0.1 trace tables, loops with continue/break, call stack. Trace 1 and 3 passed, call stack needed a worked example. Watchlist has two blocking items. Gate 1 not taken.
 - 2026-12-12 — Program set up; BrewHub folder and progress tracking created. Earlier `kotlin-mastery` exercises are not counted toward gates.

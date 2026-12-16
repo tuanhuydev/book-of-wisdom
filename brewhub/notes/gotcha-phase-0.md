@@ -11,3 +11,5 @@ One card per sub-topic, 3 to 6 lines, appended as modules clear. Plain words fir
 - Predict output character by character, including spaces and brackets; do not round it to "about right".
 - Recursion without a stopping case never returns, so no frame is ever removed and the stack fills up (stack overflow). A `while (true)` loop runs forever too, but with one frame, so it does not.
 - Why the stack is last-in, first-out: the caller waits for the callee's result, so the newest call must finish first (LIFO because of dependency, not just by definition).
+- "Stopped at line X" means line X has not run yet: write only values that already exist, and use `?` for the rest. A parameter holds what was passed in (e.g. "L"), not what the function will return.
+- Off-by-one in a loop: check the starting index and the stop condition against the first and last element before trusting the output.
