@@ -13,3 +13,10 @@ One card per sub-topic, 3 to 6 lines, appended as modules clear. Plain words fir
 - Why the stack is last-in, first-out: the caller waits for the callee's result, so the newest call must finish first (LIFO because of dependency, not just by definition).
 - "Stopped at line X" means line X has not run yet: write only values that already exist, and use `?` for the rest. A parameter holds what was passed in (e.g. "L"), not what the function will return.
 - Off-by-one in a loop: check the starting index and the stop condition against the first and last element before trusting the output.
+
+## 0.2 Boolean logic and conditions
+
+- `&&` needs both sides true (AND), `||` needs at least one (OR). So `false && false` is false; only `false || false` is false for OR. In Kotlin it is `&&`, not `&`.
+- De Morgan: pull a `!` inside a bracket, flip each side and flip the operator. `!(a && b)` is `!a || !b`; `!(a || b)` is `!a && !b`. (Unlike algebra, the operator changes.)
+- Guard clause: reject the bad cases first and `return` early, so the happy path stays flat. Order matters: the first guard that matches wins (closed beats queue full), and later guards can assume the earlier ones were false.
+- Tests that don't cover an input hide ordering bugs; find an input where two guards are both true.

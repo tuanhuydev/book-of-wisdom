@@ -5,8 +5,8 @@ Single source of truth for the Kotlin and Spring Boot senior backend program. Up
 ## Current position
 
 - **Phase:** 0 — Logical thinking and problem decomposition
-- **Module:** 0.1 — Reading code like a machine (G2); next is 0.2
-- **Next action:** Start module 0.2 (Boolean logic and conditions). Open with a short recall of the 0.1 gotcha card.
+- **Module:** 0.2 — Boolean logic and conditions (G2); next is 0.3
+- **Next action:** Start module 0.3 (Decomposition and pseudocode). Open with a short recall of the 0.1 and 0.2 gotcha cards (call-stack rule, De Morgan).
 - **Open BrewHub PRs:** none
 - **Started:** 2026-12-12
 
@@ -17,7 +17,7 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 | Module | Topic | Status | Last touched | Notes |
 | --- | --- | --- | --- | --- |
 | 0.1 | Reading code like a machine | G2 | 2026-12-16 | Gate 1 passed 2026-12-14. Gate 2 passed 2026-12-16: nested-call stack (1 blank fixed), loop with continue/break, debug off-by-one. Gate 3 waits for the first BrewHub PR (Phase 0 has no milestone). |
-| 0.2 | Boolean logic and conditions | Not started | | |
+| 0.2 | Boolean logic and conditions | G2 | 2026-12-16 | Gate 1 and Gate 2 passed 2026-12-16 (truth tables, De Morgan, guard-clause refactor, debug kata). Gate 3 waits for the first BrewHub PR. |
 | 0.3 | Decomposition and pseudocode | Not started | | |
 | 0.4 | Edge cases and test thinking | Not started | | |
 | 0.5 | Core data structures and complexity | Not started | | |
@@ -105,6 +105,10 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 
 Recurring slips and weak spots, with the module they belong to. Blocking misunderstandings are marked **(blocking)** until re-tested.
 
+- 0.1/0.2: "started and not yet returned" vs "declared and not yet run" for call-stack frames; came back as a recall error on 2026-12-16 and passed after a short kata. Recall the 0.1 card before any stack question.
+- 0.2: explaining De Morgan as algebraic "distribution"; the operator flips (`&&` to `||`), which algebra does not do. Applies it correctly in code.
+- 0.2: writes `&` where Kotlin uses `&&`; skipped writing steps before a refactor kata (Huy asked to skip steps for small katas).
+
 - 0.1: call stack snapshot (cleared 2026-12-13, passed a fresh 3-frame moment with no example). Residual slips: leaves out a frame's parameters; writes a line's future result as if it already ran (stopped AT a line means it has not run yet). Seen 3 times, still appeared in Gate 2 kata 1.
 - 0.1: a function sees only its own frame; a parameter is a copy in a new frame (cleared 2026-12-13, explained correctly after correction).
 - 0.1: reads code approximately instead of character by character (string template output, spaces, parameter names). Seen twice; fixed on the second try.
@@ -115,6 +119,7 @@ Recurring slips and weak spots, with the module they belong to. Blocking misunde
 
 Newest first. One line per session: date, what was covered, result.
 
+- 2026-12-16 — 0.2 truth tables, De Morgan, guard clauses. Gate 1 and Gate 2 passed in one session; 0.2 is now G2.
 - 2026-12-16 — 0.1 Gate 2 passed (3 katas: nested-call stack, loop with continue/break, debug off-by-one). 0.1 is now G2.
 - 2026-12-14 — 0.1 Gate 1 explain-back: passed after one re-test (recursion fills the stack; first answer said it runs forever). Feedback from Huy noted: grade mechanism, not language trivia.
 - 2026-12-13 — 0.1 trace tables, loops with continue/break, call stack. Trace 1 and 3 passed, call stack needed a worked example. Watchlist has two blocking items. Gate 1 not taken.
