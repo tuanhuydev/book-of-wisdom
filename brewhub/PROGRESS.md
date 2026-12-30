@@ -5,8 +5,8 @@ Single source of truth for the Kotlin and Spring Boot senior backend program. Up
 ## Current position
 
 - **Phase:** 0 — Logical thinking and problem decomposition
-- **Module:** 0.2 — Boolean logic and conditions (G2); next is 0.3
-- **Next action:** Start module 0.3 (Decomposition and pseudocode). Open with a short recall of the 0.1 and 0.2 gotcha cards (call-stack rule, De Morgan).
+- **Module:** 0.3 — Decomposition and pseudocode (G1)
+- **Next action:** Gate 2 katas for 0.3 (small katas, coffee domain).
 - **Open BrewHub PRs:** none
 - **Started:** 2026-12-12
 
@@ -18,7 +18,7 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 | --- | --- | --- | --- | --- |
 | 0.1 | Reading code like a machine | G2 | 2026-12-16 | Gate 1 passed 2026-12-14. Gate 2 passed 2026-12-16: nested-call stack (1 blank fixed), loop with continue/break, debug off-by-one. Gate 3 waits for the first BrewHub PR (Phase 0 has no milestone). |
 | 0.2 | Boolean logic and conditions | G2 | 2026-12-16 | Gate 1 and Gate 2 passed 2026-12-16 (truth tables, De Morgan, guard-clause refactor, debug kata). Gate 3 waits for the first BrewHub PR. |
-| 0.3 | Decomposition and pseudocode | Not started | | |
+| 0.3 | Decomposition and pseudocode | G1 | 2026-12-30 | Gate 1 passed 2026-12-30 (one prompt needed for the input/output step). Gate 2 katas next. |
 | 0.4 | Edge cases and test thinking | Not started | | |
 | 0.5 | Core data structures and complexity | Not started | | |
 | 1.1 | Kotlin basics and null safety | Not started | | |
@@ -105,7 +105,9 @@ Status values: `Not started` · `Learning` · `G1` (explain-back passed) · `G2`
 
 Recurring slips and weak spots, with the module they belong to. Blocking misunderstandings are marked **(blocking)** until re-tested.
 
-- 0.1/0.2: "started and not yet returned" vs "declared and not yet run" for call-stack frames; came back as a recall error on 2026-12-16 and passed after a short kata. Recall the 0.1 card before any stack question.
+- 0.1/0.2: "started and not yet returned" vs "declared and not yet run" for call-stack frames; came back as a recall error on 2026-12-16 and passed after a short kata. Recall the 0.1 card before any stack question. Passed a cold recall on 2026-12-30 after a two-week break (3 frames, returned function left out).
+- 0.3: leaves out an input the function needs (`waitDrinks` without the barista count). Check: compute each function by hand using only its "input" column.
+- 0.3: rounding direction; wrote "take the integer part" where the spec said round up. Fixed after a hand run with a remainder.
 - 0.2: explaining De Morgan as algebraic "distribution"; the operator flips (`&&` to `||`), which algebra does not do. Applies it correctly in code.
 - 0.2: writes `&` where Kotlin uses `&&`; skipped writing steps before a refactor kata (Huy asked to skip steps for small katas).
 
@@ -119,6 +121,7 @@ Recurring slips and weak spots, with the module they belong to. Blocking misunde
 
 Newest first. One line per session: date, what was covered, result.
 
+- 2026-12-30 — Recall of 0.1 and 0.2 cards passed. 0.3 taught (hand run, pseudocode, splitting into functions). Gate 1 passed; 0.3 is now G1.
 - 2026-12-16 — 0.2 truth tables, De Morgan, guard clauses. Gate 1 and Gate 2 passed in one session; 0.2 is now G2.
 - 2026-12-16 — 0.1 Gate 2 passed (3 katas: nested-call stack, loop with continue/break, debug off-by-one). 0.1 is now G2.
 - 2026-12-14 — 0.1 Gate 1 explain-back: passed after one re-test (recursion fills the stack; first answer said it runs forever). Feedback from Huy noted: grade mechanism, not language trivia.

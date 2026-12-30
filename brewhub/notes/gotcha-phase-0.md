@@ -20,3 +20,11 @@ One card per sub-topic, 3 to 6 lines, appended as modules clear. Plain words fir
 - De Morgan: pull a `!` inside a bracket, flip each side and flip the operator. `!(a && b)` is `!a || !b`; `!(a || b)` is `!a && !b`. (Unlike algebra, the operator changes.)
 - Guard clause: reject the bad cases first and `return` early, so the happy path stays flat. Order matters: the first guard that matches wins (closed beats queue full), and later guards can assume the earlier ones were false.
 - Tests that don't cover an input hide ordering bugs; find an input where two guards are both true.
+
+## 0.3 Decomposition and pseudocode
+
+- Order of work: what goes in and out, run one example by hand, write the steps in plain words, split into functions, then code (inputs/outputs, worked example, pseudocode, decomposition).
+- Each line of the hand run becomes one step. The order of steps can change the result: round then double is not double then round.
+- Pick a hand-run number that leaves a remainder; a number that divides evenly hides rounding bugs. "Drop the remainder" rounds down, and `Int / Int` in Kotlin does that too; "round up" is a different rule.
+- One function answers one question (single responsibility); a last function only combines the answers. When one rule changes, one function body changes.
+- Missing-input check: compute the function by hand using only its parameters. If you have to look elsewhere, a parameter is missing.
